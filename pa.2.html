@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Website Menu Styles</title>
+<style>
+  body { font-family: Arial, sans-serif; padding: 20px; }
+  h3 { margin-top: 25px; }
+  .menu span { background: lightblue; padding: 8px; }
+  .explain { color: #555; margin-top: 8px; }
+
+  .block-menu span { display: block; margin-bottom: 5px; }
+  .inline-menu span { display: inline; margin-right: 10px; }
+  .inline-block-menu span {
+    display: inline-block;
+    width: 100px;
+    text-align: center;
+    margin-right: 10px;
+  }
+</style>
+</head>
+<body>
+
+<h2>Website Menu Styles</h2>
+
+<h3>1. Block</h3>
+<div class="menu block-menu">
+  <span>Home</span>
+  <span>About</span>
+  <span>Contact</span>
+</div>
+<p class="explain">Result: Each menu item takes full width and appears on a new line.</p>
+
+<h3>2. Inline</h3>
+<div class="menu inline-menu">
+  <span>Home</span>
+  <span>About</span>
+  <span>Contact</span>
+</div>
+<p class="explain">Result: All menu items appear in one line and take only the required width.</p>
+
+<h3>3. Inline-Block</h3>
+<div class="menu inline-block-menu">
+  <span>Home</span>
+  <span>About</span>
+  <span>Contact</span>
+</div>
+<p class="explain">Result: Menu items appear in one line but width and padding can also be applied.</p>
+
+</body>
+</html>
